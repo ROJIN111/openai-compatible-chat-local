@@ -1,0 +1,47 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# Logs / runtime
+*.log
+*.pid
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node
+node_modules/
+npm-debug.log*
+dist/
+build/
+
+# Java / Maven
+target/
+*.class
+
+# Local generated data
+data/*.json
+data/*.jsonl
+data/**/conversation.json
+data/**/memory.json
+data/**/summary.json
+data/session-index.json
+data/sessions/
+
+data/session-index.json
+data/sessions/
+data/conversation.json
+data/memory.json
+data/summary.json
